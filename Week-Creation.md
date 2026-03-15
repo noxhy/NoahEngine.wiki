@@ -1,3 +1,4 @@
+## Setting Up
 In `story_mode.gd` there is a nested dictionary `options`.
 
 To create a new week you must add the following keys:
