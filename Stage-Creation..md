@@ -3,7 +3,7 @@ The default stage node has a function that needs to be connected to a conductor'
 This signal is automatically connected in `basic_song.gd`:
 ```
 if stage:
-\tplaystate_host.conductor.connect(&"new_beat", stage._on_conductor_new_beat)
+	playstate_host.conductor.connect(&"new_beat", stage._on_conductor_new_beat)
 ```
 
 There are three group this function uses: `slow_bop`, `tween_bop`, `fast_bop`.
