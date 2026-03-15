@@ -1,5 +1,5 @@
 # Setting up
-To make the stage functional with the song: Add the node to your song scene and name it `%Stage`. Since the variable is set up with that name in mind:
+To make the stage functional with the song: Add the `Stage` node to your song scene and name it `%Stage`. Since the variable is set up with that name in mind:
 ```
 @onready var stage = %Stage
 ```
