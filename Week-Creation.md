@@ -10,8 +10,10 @@ To create a new week you must add the following keys:
 - `scene` - The scene that you will be sent to upon selecting the week. This can be a cutscene or dialogue scene. If not, link the scene of the first song in the week.
 - `name` - The displayed name of the week
 <img width="207" height="64" alt="image" src="https://github.com/user-attachments/assets/b64bd6cf-c9e9-430e-a525-07f8c9d28f7f" />
+
 - `display_song_list` the displayed track list.
 <img width="223" height="270" alt="image" src="https://github.com/user-attachments/assets/1c319ab2-f53c-406e-88d8-4bb03f179fff" />
+
 `song_list` - The actual song files list. This is required for selecting the week and determining if a week is valid.
 
 ## What makes a week valid?
