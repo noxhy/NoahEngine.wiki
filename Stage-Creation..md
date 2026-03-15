@@ -15,6 +15,6 @@ if stage:
 ```
 
 # Default Functionality
-There are three groups that `stage.gd` utilizes: `slow_bop`, `tween_bop`, `fast_bop`.
-`slow_bop` and `tween_bop` should be added to nodes where the idle plays every other beat. `tween_bop` smoothly plays the animation between two beats. (ex: The girls in the school stage)
-`fast_bop` should be added to nodes where the idle plays every beat. (ex: The Mall stage)
+There are three groups that `stage.gd` utilizes: `slow_bop`, `tween_bop`, `fast_bop`:
+- `slow_bop` and `tween_bop` should be added to nodes where the idle plays every other beat. `tween_bop` smoothly plays the animation between two beats. (ex: The girls in the school stage)
+- `fast_bop` should be added to nodes where the idle plays every beat. (ex: The Mall stage)
