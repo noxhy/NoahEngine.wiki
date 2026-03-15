@@ -21,3 +21,9 @@ To create a new week you must add the following keys:
 A week is valid when:
 - It has at least 1 song in `song_list`.
 - Each song in `song_list` has the exact same difficulties. (`[easy, hard]` will not be valid with `[easy, normal, hard]`).
+
+## Week Displays
+Each week display node must be in the group `weeks`.
+Each character within the node can be in one of two groups: `bop` and `smooth_bop`:
+- `bop` and `smooth_bop` play the character's idle every other beat.
+- - `smooth_bop` plays the idle smoothly between two beats.
