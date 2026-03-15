@@ -3,7 +3,7 @@ To make the stage functional with the song, name it `%Stage`. Since the variable
 ```
 @onready var stage = %Stage
 ```
-(Obviously you can change the `NodePath` in the variable so you don't have t o name it `%Stage` every time
+_(Obviously you can change the `NodePath` in the variable so you don't have t o name it `%Stage` every time)_
 
 The default stage node has a function that needs to be connected to a conductor's new beat signal called `_on_conductor_new_beat`.
 This signal is automatically connected in `basic_song.gd`:
