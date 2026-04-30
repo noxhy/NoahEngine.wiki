@@ -12,7 +12,7 @@ To create a new week create a `Week` resource with the following properties:
 <img width="207" height="64" alt="image" src="https://github.com/user-attachments/assets/b64bd6cf-c9e9-430e-a525-07f8c9d28f7f" />
 
 - `song_list` - The list of `Song` resources. This is required for selecting the week and determining if a week is valid.
-**Note:** Songs flagged with `dont_display_until_played` will not display until there is an entry for the week name in the save file.
+- - Songs flagged with `dont_display_until_played` will not display until there is an entry for the week name in the save file.
 <img width="223" height="270" alt="image" src="https://github.com/user-attachments/assets/1c319ab2-f53c-406e-88d8-4bb03f179fff" />
 
 ## What makes a week valid?
