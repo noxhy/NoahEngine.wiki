@@ -16,7 +16,7 @@ To create a new week create a `Week` resource with the following properties:
 
 ## What makes a week valid?
 A week is valid when:
-- It has at least 1 song in `song_list`.
+- At least 1 song is in `song_list`.
 - Each song in `song_list` has the exact same difficulties. (`[easy, hard]` will not be valid with `[easy, normal, hard]`).
 
 ## Week Displays
