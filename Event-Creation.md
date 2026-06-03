@@ -1,4 +1,4 @@
-Events are stored in a nested dictionary in `chart_manager.gd`.
+Events are stored in the nested dictionary `EVENT_DATA` in `chart_manager.gd`.
 Each key is a new event with the following values:
 - `parameters`: A list of the names of the parameter values
 - **(Optional)** `texture`: Path to a texture that will show in the chart/event editors
