@@ -8,6 +8,7 @@ To make the characters interact with the notes and conductor, add them to one of
 # Camera
 ## Camera Positions
 Camera positions are either  `Marker2D` or `Marker3D` nodes in the group `camera_positions`. The camera position index is determined by the **natural order** of the nodes.
+
 <img width="226" height="68" alt="image" src="https://github.com/user-attachments/assets/26ac66dd-9a09-4872-be16-5f5d2ba7a3e6" />
 
 ## Camera Controller
