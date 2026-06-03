@@ -22,3 +22,6 @@ Playable Character:
 - `"miss_left"`, `"miss_down"`, `"miss_up"`, `"miss_right"`, `cheer`
 Metronome Character:
 - `"idle_left"`, `"idle_right"`, `"cheer"` (Plays every 50 combo), `"cheer_200"` (Plays every 200 combo), `"cry"` (Plays when a note is missed)
+
+## Hold Frames
+A hold frame is the frame the animation will loop back to while waiting for the dance animation. (ex: DD and MM's eye flicker or Darnell's lighter animation).
