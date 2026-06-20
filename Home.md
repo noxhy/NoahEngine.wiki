@@ -10,3 +10,6 @@ Be also sure to check out the built-in documentation in the Godot Editor itself 
 
 ## Noah Folder
 Default Funkin' assets are in the `funkin` folder and every essential file is in the `noah` folder. This is for easy deletion and updating of the default files of the engine. Any updates to the default NoahEngine mechanics or systems will be in the `noah` folder.
+
+## Static References
+Due to the limitations of [Godot Mod Loader](https://github.com/GodotModding/godot-mod-loader/tree/4.x-dev), static references will not work outside of the class it's written in.
