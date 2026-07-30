@@ -4,7 +4,7 @@ In `basic_song.gd` there are two variables, `player` and `enemy`. These two vari
 To make the characters interact with the notes and conductor, add them to one of three groups: `player`, `enemy` and `metronome`:
 - `player`: Plays idle every other beat and animations based off the player's hit and missed notes.
 - `enemy`: Plays idle every other beat and animations based off the enemy's hit and missed notes.
-- `metronome`: Plays idle smoothly between two beats and cries on combo break.
+- `metronome`: Plays idle every other beat, cries on combo break and cheers based off note combo.
 
 **Note:** In `basic_song.gd`, for the ui, a player and enemy node must exist under the unique node names: `%Player` and `%Enemy`.
 
