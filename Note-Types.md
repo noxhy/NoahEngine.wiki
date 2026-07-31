@@ -17,4 +17,3 @@ Here's an example:
 func note_created(note: Note, strum: Strum):
 	match note.note_type == "Bad Note":
 		note.mine = true
-```
