@@ -13,6 +13,7 @@ Properties include:
 
 One way to edit properties for your note type is to connect the `play_note_created` signal from the `Signals` autoload to a function in your song script.
 Here's an example:
-```func note_created(note: Note, strum: Strum):
+```
+func note_created(note: Note, strum: Strum):
 	match note.note_type == "Bad Note":
 		note.mine = true```
