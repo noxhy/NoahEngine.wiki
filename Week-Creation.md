@@ -1,28 +1,3 @@
 ## Setting Up
-In `story_mode.gd` there is a list of resources `weeks`.
-
-To create a new week create a `Week` resource with the following properties:
-- `week_animation` - The animation of the button that represents the week.
-<img width="388" height="129" alt="image" src="https://github.com/user-attachments/assets/9767391f-1257-4e78-83b0-ae06ab71acf9" />
-
-- `node_path` - The node that displays in the upper part of the UI
-<img width="751" height="333" alt="image" src="https://github.com/user-attachments/assets/d19c4b15-03b8-4310-9734-2c13fc7677c9" />
-
-- `week_name` - The displayed name of the week
-<img width="207" height="64" alt="image" src="https://github.com/user-attachments/assets/b64bd6cf-c9e9-430e-a525-07f8c9d28f7f" />
-
-- `song_list` - The list of `Song` resources. This is required for selecting the week and determining if a week is valid.
-
-- Songs flagged with `dont_display_until_played` will not display until there is an entry for the week name in the save file.
-<img width="223" height="270" alt="image" src="https://github.com/user-attachments/assets/1c319ab2-f53c-406e-88d8-4bb03f179fff" />
-
-## What makes a week valid?
-A week is valid when:
-- At least 1 song is in `song_list`.
-- Each song in `song_list` has the exact same difficulties. (`[easy, hard]` will not be valid with `[easy, normal, hard]`).
-
-## Week Displays
-Each week display node must be in the group `weeks`.
-Each character within the node can be in one of two groups: `bop` and `smooth_bop`:
-- `bop` and `smooth_bop` play the character's idle every other beat.
-- - `smooth_bop` plays the idle smoothly between two beats.
+The week resource contains two properties: `week_name` and `song_list`.
+`song_list` isn't directly used as a reference to the week's songs however, `GameManager` duplicates the song list so you can edit the song list without having to change the resource itself.
