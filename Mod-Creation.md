@@ -4,17 +4,17 @@ Since NoahEngine is just a set of tools, mods are more like standalone projects 
 * Mods cannot create new keybinds/use new addons (Unless someone can prove me otherwise)
 * Mods cannot create new AutoLoads
 
-## Setting Up
+# Setting Up
 Create a folder in your project. In that folder create two files: `meta.json` and `init.gd`. These are required files for your mod to work.
 
-### Init Script
+## Init Script
 In this script, this is where you'll move onto your mod's main scene. Other initial values or functions can also be called in the `_init` function.
 
 If you want to replace/add onto an AutoLoad, create a new script that extends the autoload and set the script of the autoload. Here's an example:
 `Constants.set_script(preload(path))`
 The script must be preloaded to work.
 
-### Metadata JSON
+## Metadata JSON
 In the metadata JSON create a dictionary with these keys:
 * `name: String` - The display name of your mod
 * `credits: String` - The credits of your mod
