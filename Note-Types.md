@@ -3,7 +3,6 @@ Each key is the note type ID and the value is the animation prefix of the note t
 
 Notes added to the `ignored_note_types` list will not be pressed by botplay. (Common use for this would be mines)
 
-You are able to customize the properties of notes in the `load_basic_type()` function.
 Properties include:
 * No Animation
 * Alt Animation
@@ -11,3 +10,9 @@ Properties include:
 * Damage Multiplier
 * Scoreable
 * Bad Hit (Will count as a miss when pressed)
+
+One way to edit properties for your note type is to connect the `play_note_created` signal from the `Signals` autoload to a function in your song script.
+Here's an example:
+`func note_created(note: Note, strum: Strum):
+	match note.note_type == "Bad Note":
+		note.mine = true`
