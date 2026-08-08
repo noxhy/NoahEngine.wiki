@@ -23,3 +23,12 @@ In the metadata JSON create a dictionary with these keys:
 * `description: String` - The display description of the mod. Supports BBCode and links.
 * `meta_link: String` - (Optional) Use this to link to a `meta.json` for version checking
 
+# Exporting
+To release your mods into the world, put them in a folder (name does not matter).
+Mod folders can have 3 files:
+* Icon (optional) - `icon.png`
+* Resource Pack - `<mod-name>.zip`
+* Metadata - `meta.json`
+
+Here's an example I did for Indie Cross:
+<img width="648" height="165" alt="image" src="https://github.com/user-attachments/assets/b62685b6-8190-45fe-8876-15d6ef80313e" />
