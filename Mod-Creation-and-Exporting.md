@@ -25,6 +25,8 @@ In the metadata JSON create a dictionary with these keys:
 
 # Exporting
 To release your mods into the world, put them in a folder (name does not matter).
+**Note:** As of right now, `AudioVorbisExtender` does not support anything other than Windows exports, you will have to disable any code involving Waveforms.
+
 Mod folders can have 3 files:
 * Icon (optional) - `icon.png`
 * Resource Pack - `<mod-name>.zip`
