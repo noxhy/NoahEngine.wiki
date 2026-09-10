@@ -17,10 +17,10 @@ Camera positions are either `Marker2D` or `Marker3D` nodes in the group `camera_
 <img width="226" height="68" alt="image" src="https://github.com/user-attachments/assets/26ac66dd-9a09-4872-be16-5f5d2ba7a3e6" />
 
 ## Camera Controller
-The `CameraController` node is made to handle all the functions needed during the gameplay phase of the game. It requires either a `Camera2D` or `Camera3D` to connect to.
+The `CameraController` node is made to handle all the functions needed during the gameplay phase of the game. It requires either a `Camera2D` or `Camera3D` to connect to. This node will need to be added to the `cameras` group to be found by the `Playstate` node.
 
 The default camera zoom is determined by the base zoom/FOV of the controlled camera.
 
-**Note:** This node has built-in documentation in-engine.
+**Note:** This node has built-in documentation.
 
 In order to access the controlled camera, call `get_direct()` of the camera controller.
