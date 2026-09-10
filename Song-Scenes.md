@@ -24,3 +24,6 @@ The default camera zoom is determined by the base zoom/FOV of the controlled cam
 **Note:** This node has built-in documentation.
 
 In order to access the controlled camera, call `get_direct()` of the camera controller.
+
+# UI
+Any UI nodes will need to be added to the `ui` group to be found by the `Playstate` node.
