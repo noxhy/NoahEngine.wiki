@@ -1,3 +1,5 @@
+**Note:** In versions starting 3.5 events are now a class with built-in docs.
+
 Events are stored in the nested dictionary `EVENT_DATA` in `constants.gd`.
 Each key is a new event with the following values:
 - `parameters`: A list of the names of the parameter values
